@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Paint Program</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+
+        #toolbar {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+        }
+
+        canvas {
+            background-color: white;
+            border: 2px solid black;
+            margin-top: 10px;
+            cursor: crosshair;
+        }
+
+        button,
+        input {
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="toolbar">
+        Color:
+        <input type="color" id="colorPicker" value="#000000">
+
+        Brush Size:
+        <input type="range" id="brushSize" min="1" max="30" value="5">
+
+        <button id="clearBtn">Clear</button>
+    </div>
+
+    <canvas id="paintCanvas" width="800" height="500"></canvas>
+
+    <script src="SimplePaintProgram.js" defer></script>
+
+</body>
+</html>
